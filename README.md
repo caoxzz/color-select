@@ -38,5 +38,3 @@ Plaintext
 ├── js/
 │   └── script.js   # Lógica de manipulação do DOM e eventos
 └── index.html      # Estrutura principal da página
-✒️ Autor
-Seu Nome - caoxzz
